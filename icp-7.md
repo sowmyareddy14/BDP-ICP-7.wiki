@@ -30,6 +30,8 @@ create table test1.employees (employee_id int, department text, lastname text, y
 
 copy employees (employee_id,department,lastname,years_with_company,hiredate,jobtitle,salary,managerid) from 'E:\UMKC\Summer Sem\BDP\ICP7\employee_entries.csv' with delimiter='|' and HEADER=true;
 
+![](https://github.com/sowmyareddy14/BDP-ICP-7/blob/master/table.PNG)
+
 ## Queries
 
 (1) select employee_id, lastname, jobtitle, hiredate from employees;
